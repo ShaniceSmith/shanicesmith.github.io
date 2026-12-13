@@ -1,14 +1,8 @@
-# STEM Pedagogy Multiverse — development edition v0.3
+# STEM Pedagogy Multiverse — development edition v0.6
 
-Open index.html in a browser to preview. Keep all files together.
+Amethyst Rising theme, approved homepage introduction (Rethinking instruction. Redefining evidence of learning.), phoenix artwork in the header and About page, six selectable educational dimensions, persistent theme preference and existing four tools.
 
-## GitHub Pages
-1. Sign in to GitHub and create a **public** repository named `stem-pedagogy-multiverse`.
-2. Extract the ZIP. Upload the contents (not the ZIP itself) to the repository root, including `index.html`, CSS, JavaScript and all HTML files. Commit to `main`. The empty `.nojekyll` file is optional for this site; if Windows hides it, the site can still work without it.
-3. Settings → Pages → Source: Deploy from a branch → main → /(root) → Save.
-4. Use the URL displayed in Settings → Pages once deployment succeeds. The project address is typically `https://YOUR-USERNAME.github.io/stem-pedagogy-multiverse/`.
+## Preview and update
+Open index.html locally with all files together. In your existing public repository shanicesmith.github.io, choose Add file → Upload files. Upload the extracted individual files to main at the repository root (not the ZIP or enclosing folder), then commit. GitHub Pages is already enabled; no new repository or hosting setup needed. Check Actions or Settings → Pages, then visit https://shanicesmith.github.io. If the old style remains, use Ctrl+F5.
 
-The repository and site are public; do not add confidential student or school information.
-
-## Current limits
-The guide and PDF/Word resources are not complete. LinkedIn URL, feedback/contact method, optional registration and final license are not configured. Tools are formative and unvalidated. This is not the final capstone publication.
+No student data should be entered or uploaded. Theme preference alone is saved locally. The implementation guide, PDF/Word resources, LinkedIn URL, contact and optional registration are not complete. Tools are formative and unvalidated. The original artwork has not been geographically or legally verified. This is a development edition.
