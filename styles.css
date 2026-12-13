@@ -32,3 +32,7 @@ form[data-instruction-tool] .fields{align-items:start}form[data-instruction-tool
 .feedback-embed{display:block;width:100%;max-width:900px;min-height:700px;height:1400px;margin:18px auto 0;border:1px solid var(--line);border-radius:12px;background:#fff;}
 @media(max-width:720px){.feedback-embed{height:1550px;border-radius:8px;}}
 @media print{.feedback-embed{display:none;}}
+
+/* v1.1 review: keep printed worksheets focused and prevent hidden filters from displaying. */
+[hidden]{display:none!important}
+@media print{header,footer,.skip,.tools-nav,#resource-filter,.theme-toggle{display:none!important}main{padding:0!important}.page-top{padding-top:0!important}a{color:#222;text-decoration:underline}.out{white-space:pre-wrap;overflow-wrap:anywhere}.unit-table{overflow:visible}.unit-table tr{break-inside:avoid}}
