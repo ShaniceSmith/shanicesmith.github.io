@@ -1,4 +1,4 @@
-# STEM Pedagogy Multiverse — Version 1.0 initial educational edition
+# STEM Pedagogy Multiverse — Version 1.1 release candidate
 
 Cumulative release: six developed dimensions, approved homepage, Amethyst Rising theme, static phoenix branding, twelve browser-local interactive tools and downloadable resources.
 
@@ -34,3 +34,6 @@ Located matching publisher or institutional records for the 12 core references i
 
 ## Offline Chromium review of supplied branch ZIP — December 13, 2026
 ZIP archive identifies commit ab05a8757d964ec7e35840765df966d0921d525e. Loaded all 38 HTML files with their supplied CSS, JavaScript and local images in Chromium using offline set_content rendering because navigation to local/hosted URLs is restricted in the testing environment. External iframe was replaced by a blank iframe for testing. Checked 1440px and 375px widths (76 render checks). Found mobile overflow caused by fixed underscore writing lines in student-guide.html, replaced with responsive bordered lines, committed the fix, and reran all checks using a locally patched file whose Git blob SHA matches c3de3c3c351ac62a0e34da01906be4aa9ec58623. No page-level horizontal overflow, broken local image loads, unlabeled input/select/textarea fields, or uncaught JavaScript errors in the rerun. All twelve tools generated sample output and exported text files; resource filter/search/reset and theme toggle also passed. These are offline sample tests, not full WCAG conformance, live hosting, cross-browser, download-link delivery or persistent theme navigation certification. External Wix/Google Form checks, final author biography approval, and explicit publication approval remain outstanding. No main branch merge performed.
+
+## Release candidate — author content approval, December 13, 2026
+The author confirmed satisfaction with the revised biography and overall site content; future changes may be made after release. Version 1.1 footer labels are standardized across the 38 pages. All four licensed binary replacements are integrated; the offline Chromium review and responsive student-guide fix are recorded above. The remaining external article and feedback-form checks require a normal live browser; the offline review is not full accessibility certification. Content approval is recorded, but explicit approval to merge/publish has not yet been given. Keep main unchanged until the author authorizes release.
