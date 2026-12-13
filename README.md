@@ -1,4 +1,4 @@
-# STEM Pedagogy Multiverse — Version 1.1 release candidate
+# STEM Pedagogy Multiverse — Version 1.1 educational resource edition
 
 Cumulative release: six developed dimensions, approved homepage, Amethyst Rising theme, static phoenix branding, twelve browser-local interactive tools and downloadable resources.
 
@@ -37,3 +37,6 @@ ZIP archive identifies commit ab05a8757d964ec7e35840765df966d0921d525e. Loaded a
 
 ## Release candidate — author content approval, December 13, 2026
 The author confirmed satisfaction with the revised biography and overall site content; future changes may be made after release. Version 1.1 footer labels are standardized across the 38 pages. All four licensed binary replacements are integrated; the offline Chromium review and responsive student-guide fix are recorded above. The remaining external article and feedback-form checks require a normal live browser; the offline review is not full accessibility certification. Content approval is recorded, but explicit approval to merge/publish has not yet been given. Keep main unchanged until the author authorizes release.
+
+## Version 1.1 release authorization — December 13, 2026
+The author explicitly authorized publication of Version 1.1 to the live website. This supersedes earlier instructions to keep main unchanged pending approval. The approved release includes the 38-page build, 12 educational tools, 24 library entries, original contribution framework, Multiverse Journal, and four licensed resource files. External article links and Google Form submission remain subject to live manual verification; offline testing does not establish full accessibility conformance. Deployment status must be confirmed separately through GitHub Pages and the public site.
