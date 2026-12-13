@@ -1,11 +1,9 @@
-# STEM Pedagogy Multiverse — development edition v0.7
+# STEM Pedagogy Multiverse — Version 1.0 initial educational edition
 
-Amethyst Rising theme, approved homepage introduction (Rethinking instruction. Redefining evidence of learning.), phoenix artwork in the header and About page, six selectable educational dimensions, persistent theme preference and existing four tools.
+Cumulative release: six developed dimensions, approved homepage, Amethyst Rising theme, static phoenix branding, twelve browser-local interactive tools and downloadable resources.
 
-## Preview and update
-Open index.html locally with all files together. In your existing public repository shanicesmith.github.io, choose Add file → Upload files. Upload the extracted individual files to main at the repository root (not the ZIP or enclosing folder), then commit. GitHub Pages is already enabled; no new repository or hosting setup needed. Check Actions or Settings → Pages, then visit https://shanicesmith.github.io. If the old style remains, use Ctrl+F5.
+## Update existing GitHub Pages website
+Extract this ZIP. Open ShaniceSmith/shanicesmith.github.io on GitHub, choose Add file → Upload files, and upload all extracted contents to the main branch root (not the ZIP or enclosing folder). Commit once; verify deployment in Actions / Settings → Pages. Visit https://shanicesmith.github.io and refresh. No hosting changes needed.
 
-No student data should be entered or uploaded. Theme preference alone is saved locally. The implementation guide, PDF/Word resources, LinkedIn URL, contact and optional registration are not complete. Tools are formative and unvalidated. The original artwork has not been geographically or legally verified. This is a development edition.
-
-## Version 0.7
-Adds the Curriculum Dimension, interactive curriculum review, editable Word template, and five-lesson science exemplar. All original tools retained. Upload contents to the root of your existing repository.
+## Review before sharing
+Tools are formative, practitioner-developed and not validated. Hypothetical scenarios and teacher guides are public; distribute assessment tasks separately. No identifiable student data. The About page includes the author's supplied LinkedIn profile link. Contact and feedback integration still require the author's preferred contact method. Google Docs copies may be created from editable Word resources; no hosted shared copies or registration system are included. The complete scholarly manuscript and full cross-browser/live accessibility review remain future work. Artwork rights and resource reuse terms require author review.

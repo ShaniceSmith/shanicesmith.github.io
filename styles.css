@@ -25,3 +25,10 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-seri
 
 /* v0.7 Curriculum resources */
 .audit-grid{margin-top:20px}.audit-row{min-width:0;border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--surface)}.audit-row legend{font-weight:700;padding:0 7px;color:var(--ink)}.audit-row p{color:var(--muted)}.unit-table{overflow-x:auto;margin:18px 0}.unit-table table{width:100%;border-collapse:collapse;min-width:560px;font-size:15px}.unit-table th,.unit-table td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}.unit-table thead th{background:var(--sage)}.unit-table tbody th{min-width:140px}.unit-table td{color:var(--ink)}button:disabled{opacity:.55;cursor:not-allowed}.out{font-family:inherit}.audit-row textarea{min-height:65px}@media print{body{background:white;color:black}.wrap{max-width:none}.section{break-inside:auto}.unit-table{overflow:visible}.unit-table table{min-width:0;font-size:10pt}.unit-table th,.unit-table td{color:black;padding:6px}.tile{display:block;background:white;color:black}.tile p,.note,.lead{color:black}.page-top{display:block}.actions{display:none}}
+/* v0.8 instructional tools */
+form[data-instruction-tool] .fields{align-items:start}form[data-instruction-tool] textarea{min-height:105px}form[data-instruction-tool] .actions{margin-top:20px}.tool h2{font-size:24px}.tool pre.out{font-size:15px;line-height:1.6}.stepgrid{margin-top:16px}
+
+/* Feedback: Google controls the embedded form appearance. */
+.feedback-embed{display:block;width:100%;max-width:900px;min-height:700px;height:1400px;margin:18px auto 0;border:1px solid var(--line);border-radius:12px;background:#fff;}
+@media(max-width:720px){.feedback-embed{height:1550px;border-radius:8px;}}
+@media print{.feedback-embed{display:none;}}
